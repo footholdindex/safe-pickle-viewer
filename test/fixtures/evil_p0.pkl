@@ -1,0 +1,10 @@
+(lp0
+cos
+system
+p1
+(Vecho pwned
+p2
+tp3
+Rp4
+aI1
+a.

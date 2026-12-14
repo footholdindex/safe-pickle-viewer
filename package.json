@@ -1,0 +1,87 @@
+{
+  "name": "safe-pickle-viewer",
+  "displayName": "Safe Pickle Viewer: PKL files, no Python",
+  "description": "Open Python pickle (.pkl, .pickle) files as a readable tree, with NumPy arrays and pandas DataFrames as tables. Never runs the file, needs no Python, and shows what loading it would import or run.",
+  "version": "0.1.0",
+  "publisher": "footholdindex",
+  "license": "MIT",
+  "homepage": "https://footholdindex.com/tools/safe-pickle-viewer/?utm_source=vscode-pickle-viewer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/footholdindex/safe-pickle-viewer"
+  },
+  "icon": "icon.png",
+  "keywords": [
+    "pickle",
+    "pkl",
+    "pickle viewer",
+    "pkl viewer",
+    "python pickle",
+    "pandas",
+    "dataframe",
+    "numpy",
+    "ndarray",
+    "safe",
+    "security",
+    "malicious pickle",
+    "unpickle",
+    "pickletools",
+    "no python",
+    "data viewer",
+    "binary viewer",
+    "machine learning",
+    "table",
+    "offline"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Data Science",
+    "Visualization"
+  ],
+  "main": "./src/extension.js",
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Files on virtual file systems are read into memory completely."
+    }
+  },
+  "activationEvents": [
+    "onCustomEditor:safePickleViewer.viewer"
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "safePickleViewer.viewer",
+        "displayName": "Safe Pickle Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.pkl"
+          },
+          {
+            "filenamePattern": "*.pickle"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "galleryBanner": {
+    "color": "#1f1f1f",
+    "theme": "dark"
+  },
+  "bugs": {
+    "email": "hello@footholdindex.com"
+  },
+  "pricing": "Free"
+}
